@@ -1,0 +1,4 @@
+-r microservices/marketplace/requirements.txt
+-r microservices/recommendations/requirements.txt
+grpcio-reflection
+requests
